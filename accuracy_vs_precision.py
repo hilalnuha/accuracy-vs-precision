@@ -1,7 +1,7 @@
 """
 Reproduksi percobaan paper:
   H. H. Nuha dan V. I. HAM, "Accuracy vs. Precision",
-  LOGIC: Jurnal Penelitian Informatika, Vol. 2, No. 2, 2024.
+  LOGIC, Vol. 2, No. 2, 2024.
 
 Isi skrip:
   1. Fungsi metrik (Persamaan 1-2: accuracy, precision; ditambah recall dan F1)
