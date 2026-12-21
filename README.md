@@ -4,8 +4,6 @@ Python code that reproduces the numerical examples in the tutorial paper **"Accu
 
 The script computes accuracy, precision, recall and F1 from confusion matrices for every case in the paper and checks the results against the reported values. It also includes an extra threshold-sweep simulation on synthetic data.
 
-![Results](accuracy_vs_precision.png)
-
 ## Experiments
 
 | Case | Setting | Models | Paper reference |
@@ -43,7 +41,7 @@ pip install -r requirements.txt
 python accuracy_vs_precision.py
 ```
 
-The script prints the confusion matrices, the metric tables, the verification against the paper, and the threshold sweep. It saves the figure as `accuracy_vs_precision.png`.
+The script prints the confusion matrices, the metric tables, the verification against the paper, and the threshold sweep. It also generates the summary figure `accuracy_vs_precision.png` (metric bar chart and threshold-sweep curves).
 
 ## Citation
 
