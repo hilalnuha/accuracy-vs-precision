@@ -1,6 +1,6 @@
 # Accuracy vs. Precision
 
-Kode Python untuk mereproduksi contoh-contoh numerik pada paper tutorial **"Accuracy vs. Precision"** (LOGIC: Jurnal Penelitian Informatika, 2024).
+Kode Python untuk mereproduksi contoh-contoh numerik pada paper tutorial **"Accuracy vs. Precision"** (LOGIC, 2024).
 
 Skrip ini menghitung accuracy, precision, recall, dan F1 dari confusion matrix untuk setiap kasus di paper, lalu memverifikasi hasilnya terhadap nilai yang dilaporkan. Skrip juga memuat simulasi tambahan berupa sapuan threshold pada data sintetis.
 
@@ -47,13 +47,13 @@ Skrip menampilkan confusion matrix, tabel metrik, hasil verifikasi terhadap pape
 
 Jika Anda menggunakan kode ini, mohon sitasi paper berikut:
 
-H. H. Nuha dan V. I. HAM, "Accuracy vs. Precision," *LOGIC: Jurnal Penelitian Informatika*, vol. 2, no. 2, hlm. 1–5, 2024, doi: 10.25124/logic.v2i2.
+H. H. Nuha dan V. I. HAM, "Accuracy vs. Precision," *LOGIC*, vol. 2, no. 2, hlm. 1–5, 2024, doi: 10.25124/logic.v2i2.
 
 ```bibtex
 @article{nuha2024accuracy,
   author  = {Nuha, Hilal H. and HAM, Vidia Ilyana},
   title   = {Accuracy vs. Precision},
-  journal = {LOGIC: Jurnal Penelitian Informatika},
+  journal = {LOGIC},
   volume  = {2},
   number  = {2},
   pages   = {1--5},
